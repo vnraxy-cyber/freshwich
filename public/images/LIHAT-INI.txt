@@ -1,0 +1,3 @@
+Taruh foto asli di folder ini dengan nama file sesuai server/db.json, mis.:
+roma-club.jpg, ayam-teriyaki.jpg, cat-subs.jpg, banner-1.jpg, offer-combo.jpg, dst.
+Jika file belum ada, aplikasi menampilkan huruf pertama nama menu sebagai cadangan.

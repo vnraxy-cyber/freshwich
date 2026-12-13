@@ -1,0 +1,277 @@
+{
+  "users": [
+    {
+      "id": "31ad8e8d-d140-4c27-8b42-28537d7e64db",
+      "name": "zalfa",
+      "email": "demo@pelukkado.id",
+      "phone": "08123456789",
+      "password": "a3c2dc18c786793a9054e009b0f2a612:f082a15574c3bd9ba7bce3e0b91b1446152ac3cf4966bb0518233f7cca336760"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "b648aced-543f-4c15-b898-5858b60e2276",
+      "userId": "31ad8e8d-d140-4c27-8b42-28537d7e64db"
+    }
+  ],
+  "orders": [],
+  "categories": [
+    {
+      "id": "all",
+      "label": "Semua",
+      "image": "https://images.unsplash.com/photo-1554433607-66b5efe9d304?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": "subs",
+      "label": "Sandwich",
+      "image": "https://images.unsplash.com/photo-1554433607-66b5efe9d304?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": "wraps",
+      "label": "Wrap",
+      "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": "salads",
+      "label": "Salad",
+      "image": "https://images.unsplash.com/photo-1564185722618-ae3ffa1ac5aa?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": "drinks",
+      "label": "Minuman",
+      "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": "cookies",
+      "label": "Kue",
+      "image": "https://images.unsplash.com/photo-1519682214708-973477a2529a?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": "sides",
+      "label": "Camilan",
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=900&q=82"
+    }
+  ],
+  "products": [
+    {
+      "id": "roma-club",
+      "name": "Roma Club",
+      "category": "subs",
+      "description": "Salami sapi, pepperoni, ham, keju, selada",
+      "price": 42000,
+      "rating": 4.8,
+      "reviews": "12,5 rb",
+      "badge": "Terlaris",
+      "image": "https://images.unsplash.com/photo-1554433607-66b5efe9d304?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": "ayam-teriyaki",
+      "name": "Ayam Teriyaki",
+      "category": "subs",
+      "description": "Ayam panggang, saus teriyaki, tomat, bawang bombay, keju",
+      "price": 38000,
+      "rating": 4.7,
+      "reviews": "8,7 rb",
+      "badge": "Populer",
+      "image": "https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": "kebun-segar",
+      "name": "Kebun Segar",
+      "category": "subs",
+      "description": "Selada, tomat, timun, paprika hijau, bawang bombay, zaitun",
+      "price": 32000,
+      "rating": 4.6,
+      "reviews": "6,3 rb",
+      "badge": "Rendah kalori",
+      "image": "https://images.unsplash.com/photo-1738486511470-471be341a1e3?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": "tuna-melt",
+      "name": "Tuna Melt",
+      "category": "subs",
+      "description": "Tuna mayo, keju leleh, timun, tomat",
+      "price": 36000,
+      "rating": 4.5,
+      "reviews": "4,1 rb",
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": "wrap-ayam",
+      "name": "Wrap Ayam Panggang",
+      "category": "wraps",
+      "description": "Ayam panggang, selada, tomat, saus ranch",
+      "price": 34000,
+      "rating": 4.6,
+      "reviews": "3,2 rb",
+      "badge": "Populer",
+      "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": "wrap-sayur",
+      "name": "Wrap Sayur Panggang",
+      "category": "wraps",
+      "description": "Terong, zukini, paprika, hummus",
+      "price": 31000,
+      "rating": 4.4,
+      "reviews": "1,9 rb",
+      "badge": "Rendah kalori",
+      "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": "salad-ayam",
+      "name": "Salad Ayam Panggang",
+      "category": "salads",
+      "description": "Ayam panggang, romaine, tomat ceri, timun, saus lemon",
+      "price": 35000,
+      "rating": 4.5,
+      "reviews": "2,7 rb",
+      "badge": "Rendah kalori",
+      "image": "https://images.unsplash.com/photo-1564185722618-ae3ffa1ac5aa?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": "salad-tuna",
+      "name": "Salad Tuna",
+      "category": "salads",
+      "description": "Tuna, selada, jagung manis, tomat, zaitun",
+      "price": 33000,
+      "rating": 4.4,
+      "reviews": "1,4 rb",
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1738486511470-471be341a1e3?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": "es-teh-lemon",
+      "name": "Es Teh Lemon",
+      "category": "drinks",
+      "description": "Teh seduh segar dengan perasan lemon",
+      "price": 14000,
+      "rating": 4.7,
+      "reviews": "5,6 rb",
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": "jus-jeruk",
+      "name": "Jus Jeruk",
+      "category": "drinks",
+      "description": "Jeruk peras tanpa gula tambahan",
+      "price": 18000,
+      "rating": 4.6,
+      "reviews": "2,2 rb",
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": "kue-cokelat",
+      "name": "Kue Keping Cokelat",
+      "category": "cookies",
+      "description": "Keping cokelat lumer, dipanggang hangat",
+      "price": 12000,
+      "rating": 4.8,
+      "reviews": "7,4 rb",
+      "badge": "Terlaris",
+      "image": "https://images.unsplash.com/photo-1519682214708-973477a2529a?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": "kue-oat",
+      "name": "Kue Oat Kismis",
+      "category": "cookies",
+      "description": "Oat gurih manis dengan kismis",
+      "price": 12000,
+      "rating": 4.5,
+      "reviews": "1,8 rb",
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1519682214708-973477a2529a?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": "keripik",
+      "name": "Keripik Kentang Panggang",
+      "category": "sides",
+      "description": "Renyah, dipanggang tanpa digoreng",
+      "price": 10000,
+      "rating": 4.4,
+      "reviews": "2,5 rb",
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": "sup-jagung",
+      "name": "Sup Jagung Krim",
+      "category": "sides",
+      "description": "Sup hangat dengan jagung manis dan krim",
+      "price": 19000,
+      "rating": 4.3,
+      "reviews": "1,1 rb",
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=82"
+    }
+  ],
+  "banners": [
+    {
+      "id": 1,
+      "tag": "Waktu terbatas",
+      "title": "Rasa Mantap.",
+      "accent": "Pilihan Segar.",
+      "text": "Dibuat segar, khusus untukmu. Setiap hari.",
+      "image": "https://images.unsplash.com/photo-1554433607-66b5efe9d304?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": 2,
+      "tag": "Baru",
+      "title": "Roti Hangat.",
+      "accent": "Isi Melimpah.",
+      "text": "Panggang sebentar, langsung ambil di outlet.",
+      "image": "https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": 3,
+      "tag": "Hemat",
+      "title": "Paket Komplit.",
+      "accent": "Diskon 25%.",
+      "text": "Sandwich, minuman, dan kue dalam satu paket.",
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82"
+    }
+  ],
+  "offers": [
+    {
+      "id": "combo",
+      "title": "Diskon hingga 25%",
+      "text": "Untuk paket combo pilihan",
+      "discount": 25,
+      "image": "https://images.unsplash.com/photo-1554433607-66b5efe9d304?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": "pagi",
+      "title": "Sarapan Hemat",
+      "text": "Sandwich + es teh lemon, pesan sebelum jam 10.00",
+      "discount": 15,
+      "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=900&q=82"
+    },
+    {
+      "id": "kue",
+      "title": "Kue Gratis",
+      "text": "Gratis 1 kue keping untuk pembelian 2 sandwich",
+      "discount": 0,
+      "image": "https://images.unsplash.com/photo-1519682214708-973477a2529a?auto=format&fit=crop&w=900&q=82"
+    }
+  ],
+  "outlets": [
+    {
+      "id": "o1",
+      "name": "FreshWich Lippo Cikarang",
+      "address": "Jl. MH Thamrin, Lippo Cikarang"
+    },
+    {
+      "id": "o2",
+      "name": "FreshWich Jababeka",
+      "address": "Jl. Niaga Raya, Cikarang"
+    },
+    {
+      "id": "o3",
+      "name": "FreshWich Delta Mas",
+      "address": "Jl. Ki Hajar Dewantara, Cikarang Pusat"
+    }
+  ]
+}
